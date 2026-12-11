@@ -1,17 +1,18 @@
-# Sistema de Gestión de Eventos (EventosAPI)
+# EventMaster - Sistema de Gestión de Eventos
 
-## Descripción del Proyecto
-Plataforma integral diseñada para la gestión de eventos y la reserva de entradas. El sistema está compuesto por una API RESTful que sirve como backend, un panel web administrativo para organizadores, y una aplicación móvil para que los usuarios finales puedan explorar y reservar eventos.
+Plataforma integral para la gestión de eventos y reserva de entradas. El sistema está compuesto por una API RESTful, un panel de administración web y una aplicación móvil para los usuarios finales.
 
-## Arquitectura del Proyecto
-El proyecto está dividido en tres partes principales:
-1.  **API REST (Backend):** Desarrollada en ASP.NET Core, maneja la lógica de negocio, autenticación y acceso a datos.
-2.  **Panel Web (Frontend):** Interfaz administrativa para la gestión de eventos (Node.js).
-3.  **App Móvil:** Aplicación para usuarios finales (React Native).
+## Características Principales
+*   **API RESTful:** Backend robusto para la gestión de eventos, usuarios y reservas.
+*   **Panel Web:** Interfaz administrativa para creadores de eventos.
+*   **App Móvil:** Aplicación en React Native para que los usuarios consulten eventos y reserven entradas.
+*   **Optimización:** Consultas SQL optimizadas para garantizar respuestas rápidas.
 
-## Tecnologías Utilizadas
-*   **Backend:** C#, ASP.NET Core, Entity Framework Core
+## 🛠️ Tecnologías Utilizadas
+*   **Backend:** C# / ASP.NET Core
 *   **Base de Datos:** SQL Server
-*   **Frontend Web:** Node.js, Express, (Motor de plantillas o React)
-*   **App Móvil:** React Native
-*   **Autenticación:** JWT (JSON Web Tokens)
+*   **Frontend Móvil:** React Native
+*   **Otros:** Node.js, APIs RESTful, POO, MVC
+
+## 👨‍💻 Mi Rol
+Diseñé la arquitectura de la API RESTful en ASP.NET Core y SQL Server, aplicando patrones de diseño (POO y MVC). Fui responsable de la integración exitosa de la API con la aplicación móvil en React Native.
