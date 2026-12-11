@@ -8,7 +8,7 @@ Plataforma integral para la gestión de eventos y reserva de entradas. El sistem
 *   **App Móvil:** Aplicación en React Native para que los usuarios consulten eventos y reserven entradas.
 *   **Optimización:** Consultas SQL optimizadas para garantizar respuestas rápidas.
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 *   **Backend:** C# / ASP.NET Core
 *   **Base de Datos:** SQL Server
 *   **Frontend Web:** Node.js
