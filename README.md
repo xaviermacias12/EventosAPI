@@ -11,6 +11,7 @@ Plataforma integral para la gestión de eventos y reserva de entradas. El sistem
 ## 🛠️ Tecnologías Utilizadas
 *   **Backend:** C# / ASP.NET Core
 *   **Base de Datos:** SQL Server
+*   **Frontend Web:** Node.js
 *   **Frontend Móvil:** React Native
 *   **Otros:** Node.js, APIs RESTful, POO, MVC
 
