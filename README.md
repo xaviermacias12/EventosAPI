@@ -15,5 +15,5 @@ Plataforma integral para la gestión de eventos y reserva de entradas. El sistem
 *   **Frontend Móvil:** React Native
 *   **Otros:** Node.js, APIs RESTful, POO, MVC
 
-## 👨‍💻 Mi Rol
+## Mi Rol
 Diseñé la arquitectura de la API RESTful en ASP.NET Core y SQL Server, aplicando patrones de diseño (POO y MVC). Fui responsable de la integración exitosa de la API con la aplicación móvil en React Native.
